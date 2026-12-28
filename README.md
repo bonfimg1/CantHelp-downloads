@@ -8,6 +8,8 @@ Programa para Windows que liga e desliga ajudas em jogos de um jogador.
 
 **Middle-earth: Shadow of War** (Steam, versão 1.0.8874.0): modo fantasma, vida, foco, poder, Ira Élfica e flechas infinitas, dano e XP aumentados, adicionar mirian e pontos de habilidade.
 
+**Conquistas da Steam**: veja quais você tem e libere ou bloqueie uma de cada vez. Isso muda sua conta Steam, e outras pessoas podem ver.
+
 ## Como usar
 
 1. Abra o instalador e clique em Instalar. Não precisa de administrador.
@@ -16,9 +18,13 @@ Programa para Windows que liga e desliga ajudas em jogos de um jogador.
 
 ## Antes de usar
 
-- Use só offline e em jogos de um jogador. Não use em modos online.
+- Use as opções só offline e em jogos de um jogador. Não use em modos online.
 - Faça uma cópia do seu save antes.
 - O programa lê e altera a memória do jogo enquanto ele está aberto. Por isso, e por não ter certificado, o Windows ou o antivírus podem mostrar um aviso.
-- As atualizações são assinadas, e o instalador abre para você confirmar.
+- As atualizações são assinadas e só instalam quando você clica em Atualizar agora.
 
-Projeto independente, sem ligação com os criadores dos jogos.
+## Créditos
+
+A parte de conquistas é uma versão modificada do [Steam Achievement Manager](https://github.com/gibbed/SteamAchievementManager), de Rick (gibbed), licença zlib.
+
+Projeto independente, sem ligação com a Valve nem com os criadores dos jogos.
