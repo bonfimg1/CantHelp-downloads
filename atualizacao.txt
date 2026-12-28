@@ -1,10 +1,8 @@
-assinatura=lPscXGGppMN4qONcnoFhvlcf5Co/KY/dXxLtaPxo5bLc1l9hJ5T1c5p0H4Vq9WMvn53HScqJrl84S0AcjvJ5C/4ddIdoiIPyBf/ianPC/aUMTSHAmIcE3zcNczkZTGb4HlaBUTygew1zdwx2zDsgMm2PsXC6Uqar6p1ZXsonhKXRgD9lXiZE1J4Nh4tsmrT0rWmEosB7Zm5ObGiY9yUx5jdMblkcxTSkD0ydosDfynqlHT0BKZUbNi0qF4/ZzGBpTZ1K+LRyi+CAgCPZkOXvInjYlaqUWL9l81OjMpLCzf8fpc3BXg0QDi5CqrBmmOUC9EaSRhn70JfyhuIAfHyKYsHWPEe+GyUyCOpcsHeGGVkzS+JX12/Nst0AT74K03qCQ9EpYqi+jIFyCxoq7sOT37dqnLgQTbjRGQiBh8uhWUNfqGaVj6gpQFFizLyfvyO5SxAuRtVOKWYaT+4jnv2chrPSy68qNfvuCb3Vy0KozFLu5hSE5wkclM4ytMV0GJoW
-versao=3.0.0
+assinatura=ugHCnGeu7TCXSOWUP4TgwP5SzVLPitqzP53LkZMJZ615A4GNVv+pt5xIqMnhZOSV/Icy4949lW4/FplC90C1JOcNwxdZ3jDivxL0IDogp/VsgZczC8Zbf6PMyXeg6l608Yal19rOS5Iu4Q1+BBw+q9DY0smOs7W0dAzo+Rh2u7mqjSWlWBVjrM/nbCzRrF1/LdAYveY2LOfAoKdko4IbAGs9TjIzq2+rwISwoKjikq6/6N7Q56gKLPCzR2Cj2QenbK/FpjH13SPn/8gu+ojZBFnIo5LB1JRTFIDZ7rZVmFXTn/2dukOIJgj56BWWyvTkwF1rIKPohD9GF6FK+8GWfuJy3hnLTg9VeJ5QC/mBYojttxmyLa6uuFGQmTxFpgYwh07/3qgouuAPt2UtP5JJixKiv0XsW8fh5ib2CvWfJobTpviUR7w9F8bIzGePInCKPecpHI6Re3Bs8iqZsJlI7+3WMNTS8CPGC/o7kVJGJdbIMONYdHK5Wn/EYSJgH/Wn
+versao=3.1.0
 arquivo=CantHelp-Instalador.exe
-sha256=75eb5020dee257096136766ab7c0922804358e0a32c4f1bbd13e7fa6034cea83
-tamanho=182784
-nota=Identidade nova: símbolo, cores e letras próprias
-nota=Atualizar sozinho, em Configurações. Nunca com o jogo aberto
-nota=Conquistas com ícone, raridade e uma confirmação bem melhor
-nota=Favoritas: marque a estrela e ligue todas com um clique ou Ctrl + F11
-nota=Saves: cópia automática por dia, cópia na hora e restauração
+sha256=e66f3fef93b13184e82ee20a33b61fd46ffe090b0efcc8eab4e9f4776c590e44
+tamanho=198144
+nota=Ajuda na hora certa: cura você uma vez quando a vida fica baixa, nos números que você escolher
+nota=Fixe uma conquista e ela aparece no canto da tela enquanto você joga
+nota=Diário: tempo de jogo por dia e as conquistas que você ganhou em cada um
