@@ -1,7 +1,11 @@
-assinatura=qfpGNeeOWbgLIF94XQCrYZcQwUhG0iYTo3HAVD/D5SqFz25j8RMJ1/bov59fzb0Aaj7vfGFqz9l8IxXZM2I/FfMh6ESZ/kBISeD4POPUtwTGcDkwhHIGZCmYt+AscHUA4fnOSWNKlk+0h6KS0JF9i63De1OI8zlyCZ4k614ghQKs59IvQ7M6G6tLCuv7APsC1OBZAruPbyEuwZQ12brrs4IFneIxmCtQvKdJ3rK+5lKMIacRoRM30KUv2J2uklNLJpfWLn0ijXsrfBWrYjkDg1MR0vSaZHwsIGTETwrMR0xwHn9SWAC2q3zNefZLU6M9MOCUn/cB4w7eI8tntrK3yHjSGEfc6rQZMEBBqqfHn6TBx3PpvKumm89Ax7NqqtZdLa2d7qUmMR1VOUsi5shNuLRs/aL0W/Fk4d7rImpP17iD8OaF1gphj8g+1al4gpdrKkCXKN1Ista58jJefJOZjCevCmBT/tK/d2wL/eV75+UDZwLaRxGsiuXvPLdwzQOC
-versao=3.2.0
+assinatura=aNkuyaKH8ubA3ZbNWR84vteJLdAYPkKaok4hANZp6zjG8AZo6Bcn5UcPVF0GuPErKFggWkcc7X46GSNu3A8Y5+KlKeq2L8d9wggpMNt2/tIvyZnIq7B+qWd9vZlQ8wEv7cC1CPJQ0KFT4rLpaE2IUip2w2dgj6yLL3BJz0Bhwv5f5wwHgxpTpAO85l4wJUlsDzoVxvZRjejZW1A08VsQbrv29gZESbJNuNGImgigXEwXbePSmhTDp0ZYnMsvSCoX7XmOYO7Xs6JglOZsREChKWjeE4dpRYjyYVRADBFRA/4/xzJQSBo4YNdeLX0xqtfZ0pkGw6h9xMrvUnIAN4biFL9rS7rS8/oc3+TNpbrWg+hdJB+k+feRm0bb2uk2g/jv7GtNdH8oktD/lDUO8I9tuUNRbNn8nrvR9krC3mYEwWuvLAP/Fha7DlbkRDXkBV2bUKCbQZ9T8pN5Mw958JZDf5G7N74inEyHfe/5NY5vOUEqUi4iLOeRk2BJFxh5ADcq
+versao=3.3.0
 arquivo=CantHelp-Instalador.exe
-sha256=6e6c4fc37a76030867513b3185eb40201037e6d06e027a2306dad3e5abc78146
-tamanho=249344
-nota=SPT Tarkov: modo fantasma, raio X, menos chefes e criar chefe, PMC ou scav. Só para o SPT, nunca no Tarkov oficial
-nota=O CantHelp instala, atualiza e remove o mod do SPT para você
+sha256=e73dda1b0c9acafee59074ba696eb5b9d6aac1af45ab380683760a208a50fe4b
+tamanho=293888
+nota=SPT Tarkov, sobrevivência: vida infinita, dano menor, fôlego, fome e sede, e mais peso
+nota=SPT Tarkov, armas: munição infinita, sem travar, sem gastar e menos recuo
+nota=Chefes inimigos entre si: bandos diferentes brigam quando se veem
+nota=Raio X de itens: nome e preço do que vale a pena, no chão, em caixas e em corpos
+nota=Fora da partida: esconderijo mais rápido, mais XP e seguro rápido
+nota=Cópia diária do perfil do SPT, com botão de restaurar
