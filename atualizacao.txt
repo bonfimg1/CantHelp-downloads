@@ -1,8 +1,9 @@
-assinatura=UGaC3DGJOCPviaCCo+AwsE0OkyGe3PauZdS7W0j0dDG431vMgQZSwsgQb3fxOGzEaRcr34Alrhz7CEhwYmy6eR3gc1Q5fIU87zSYkaj9H+HTSjChHwVgf61pl7Ko0iQwSrbcuP6/X8PuEPK/t9UjCTwi4n3zWEkS7GGXOB+rUTlujVaCxOzJK6dBV+c64n0jE1xjavtcPWaR6yXG4uiKVWoCRGoNwcNqtdmDkKcfPVCdEJTZepERCkgZPj/pn2bPBn8Sp7NQZeBVTxVauQhsis4UqI69Fi4I5UQHmygFcethM+2Zs67bKbydZyf4Dx/uJouGnz8nqGSDIWhS79BdUV94i7ni9yUhiZ/pLaaUqHQeo0DHwP3+YHxAQJqpOlz4U6xyC5liF3H671o7P5/p2eD6MkNZTN2EmbVdqffNrxPfQOcCIUZ6xxZbnyHMjNud+G+m7rKR+kRtvSGVDrw4J1nU1ZAD+hjWmOSs45XN9DnrbRnbaeX6i0K7noa9HRKk
-versao=3.7.0
+assinatura=EaLDr/62bKDCn82bgSnQiXdjbNKSTGrHTEARBJvA/4ge8+r3yzl4Zb77QyUK2LLLt2GzGsW0UoH2Qb9Z6PyFhCzh1ys1pQ7G4YxKpKjDnm9UgZDnmUwNMbo2CcDeUU/vt21mzLuwNTVo6fdUDkd8ZYwrqEKBrbPUMcHztjXF3U/hiXiRWLDxLh3L+FrAHilMuyelAl7upBrVTHIr1a6RcCFvVqiWSJIv9f61xHJI38j+ZXXbmT3ScDCmCdYgiRp4mDYdEr8cu8BqOuFZYknrBow34nZs9QXVQC0e/0ieylRUSYHZu1y6gLuESincMTVncQ4TvP5z5hsMuSB8V9eo/Psrkc1O+UL2pn9RhVtV+L7gUnQq8jfF5HyBdkPZ4Zza1uAcIz6Gm+hbvB6Gs7fJbEdqCQTw99OdHW/5ydBrLKuLxxSILDbMzFWcRU0m+p0sT+LG0s88uq7QE7EO7o4Al/3YJ9w973poDGuGrVcUHX6TR5Ks9bN5sfg5Ae+ATH65
+versao=3.8.0
 arquivo=CantHelp-Instalador.exe
-sha256=3f72647034f5486ab4dbb9d277d9d240a51dec9f269f8ec2be7d0c541ecbe6c5
-tamanho=409088
-nota=Red Dead Redemption 2, aba Spawn: pegue itens, armas e munição, e crie cavalos, animais, pessoas, personagens e carroças
-nota=As pessoas podem ser aliadas ou inimigas, e um botão apaga tudo o que foi criado
-nota=Red Dead Redemption 2: opção nova fica travada, com aviso, enquanto o jogo aberto usa o mod antigo
+sha256=24c2052590da6486985b31befe1fc7a3f011c4b62b68a8a1cc379b33a5e5440a
+tamanho=407040
+nota=Todos os jogos agora têm a mesma base: favoritas, atalho por opção, aviso na tela, busca, desligar tudo, saves e diário
+nota=Red Dead Redemption 2: fixar conquista na tela e Ajuda na hora certa
+nota=Os atalhos valem só para o jogo aberto
+nota=Atualizar sozinho agora também espera o Red Dead e o Tarkov fecharem
