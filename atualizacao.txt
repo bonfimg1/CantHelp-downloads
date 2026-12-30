@@ -1,7 +1,8 @@
-assinatura=NOvLKUFXMo8TMbup77Pgo3EjuZHK5P4BDsQ8W1PLYdNkfUTAVK3a8x6Zl2UtG8D+Cckl0VvpJhvXmQg0BS+rmLHtY8RckfXn8VmoDwBsVXN/cd8dkWTSUuY2hm1HN/TiPZyxZBCrhkJ9TQFFVa4Hm2GNybG8lYrbi3+6x+20ByH5QAvlSyzfQ4+cuTkRKH3wOkBdIdnr+EBDPReSWVMAXJyTOSAsvd/XmP26r0TJeks/hOA02ERcCGacI/wXutYoWA3tumEh66fuehyAYayKRsuCW//vqNzrzDR1opXOK83xkmUTx5A8ey3C9iHLID778r8pK+4nCmffrLkjpIq4jtZ1zkEm+fDRtcFYq8xUxU/C5jBQJdbMsi2QQIDb70YgTloPTdowpIgqczF8HOXjKN0J0Ui2HmvGDnCcZJqSnPPug3j870GtNDxR4Ux2V9MWc+37lncfGvAepn8SilP5fmqxs3kAtTm+1QHzlN8DYr2cYl1DJSujO+J0XLAzZART
-versao=3.6.0
+assinatura=UGaC3DGJOCPviaCCo+AwsE0OkyGe3PauZdS7W0j0dDG431vMgQZSwsgQb3fxOGzEaRcr34Alrhz7CEhwYmy6eR3gc1Q5fIU87zSYkaj9H+HTSjChHwVgf61pl7Ko0iQwSrbcuP6/X8PuEPK/t9UjCTwi4n3zWEkS7GGXOB+rUTlujVaCxOzJK6dBV+c64n0jE1xjavtcPWaR6yXG4uiKVWoCRGoNwcNqtdmDkKcfPVCdEJTZepERCkgZPj/pn2bPBn8Sp7NQZeBVTxVauQhsis4UqI69Fi4I5UQHmygFcethM+2Zs67bKbydZyf4Dx/uJouGnz8nqGSDIWhS79BdUV94i7ni9yUhiZ/pLaaUqHQeo0DHwP3+YHxAQJqpOlz4U6xyC5liF3H671o7P5/p2eD6MkNZTN2EmbVdqffNrxPfQOcCIUZ6xxZbnyHMjNud+G+m7rKR+kRtvSGVDrw4J1nU1ZAD+hjWmOSs45XN9DnrbRnbaeX6i0K7noa9HRKk
+versao=3.7.0
 arquivo=CantHelp-Instalador.exe
-sha256=837e667d641d77dce9fbf13080bb001e5b62d2eb34f9328e6be28a7e119dedf5
-tamanho=345600
-nota=Red Dead Redemption 2: crie bolsas e melhorias do acampamento com o Pearson sem precisar dos materiais
-nota=O mesmo para as roupas do caçador, sem precisar das peles
+sha256=3f72647034f5486ab4dbb9d277d9d240a51dec9f269f8ec2be7d0c541ecbe6c5
+tamanho=409088
+nota=Red Dead Redemption 2, aba Spawn: pegue itens, armas e munição, e crie cavalos, animais, pessoas, personagens e carroças
+nota=As pessoas podem ser aliadas ou inimigas, e um botão apaga tudo o que foi criado
+nota=Red Dead Redemption 2: opção nova fica travada, com aviso, enquanto o jogo aberto usa o mod antigo
