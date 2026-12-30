@@ -1,8 +1,6 @@
-assinatura=XPCEXemE/47EbG/sM/uB0evPrLXtNA+Jirsa9GgsACdXZFP/ek2h4lfV0+WMx5lttoPFD+vnCfsiDZAwmwB7fcz1p2YTLgyQwqD93ZkWDjxkQxJs8m5WOYqKuzC2Xsqxw69J3vVH7vF/ezHJQpsznvl/Y0xpGCBbWNuwH4BcVMgucdTsi08k01j6jFu0mdUVW45oIupLqLCd584fJXnVgPNNexQ5Q1U9jZe0heQtFi2FNbbKEQQiZHtDQQ30myQCC3c3bKmjemCdHt0lS4ZsynhzDLQ53eRPSYSljweBUjQ4gGcIQxnU4MnSKvN6MIyL4JAfrdYwl3jjr+wf/z6PZ2kTXIt/6tSIpsEzNrIOEyLWzfLzZOzRlccZ5QLz3ERSUpw7oqIVnMuyQ8AzaQfjHUuU3RDGCnJn5APW58TMrM5FNieUtIL9JSMFtTPOVoOzK4v46YsancIm4PMWSqyVkuZ/iCXH4U3Ap1D5uMPCu6UbwG9iaR/+VcoJIsYWh0/o
-versao=3.4.0
+assinatura=FyC9ekNzUzMtqXWhUr/xszQnxahfCJnNn4Bmezi2GxtN5mqTf2lT6rUvZ6YfhI+/S/aM2XuMad8XXRCo1no/SpWCk5XTb72mTTbcGuEpCzHiN2p/i+MyBMSZ+ssq94OOyM4dD05peJ/rJ33JBUq9OzcYTX8CiCJenkqCZKN9T1BlmrmRdSOqSinJ0vsAu506WXVd8n8XkdSQ9vXGE1ZOwWilc3lis3PKaGtiFG4RozxRXGccB2Jdwwuwav1F42mywB6UELbVs8lPCNLO9Ra5YzDAGmEHWjkaBuJpNPtpO5fwolK8SFbbZ5JcxSJiLucReO1Tav9rxUMpglWRH8uEOz3/Udz/W0xHRFkPXtPf/tgykkdu+ctFqHLOKnbUnQWIpra2ZYXs5gra9tYdJWDR6Y+GQixXmAKBu3/j/W5CA9bHLv2KyG6mKEwSzVtsoxYPChXFX3fceHHwPvMjCmPdi/LGwuR6S7bvXynHIdMUtzN/B2UP24/OzD85buMhH8I7
+versao=3.4.1
 arquivo=CantHelp-Instalador.exe
-sha256=e2b8c8cf38f8d77604d6f91ea3e0d57502714e1bb86d6993ca37273fc2d93a2e
-tamanho=333824
-nota=Red Dead Redemption 2, modo história: vida, fôlego e Dead Eye infinitos, armas, dano, cavalo, modo fantasma e mais
-nota=Ganhar dinheiro, ir até o marcador do mapa e avançar a hora, direto pelo CantHelp
-nota=O CantHelp instala e atualiza o mod do Red Dead, e copia seu save uma vez por dia. Precisa do ScriptHook no jogo
+sha256=15eaa6196503e948ab16e286047c5c3598f5387a9c0ac80acc0911a01751c6b9
+tamanho=334336
+nota=Red Dead Redemption 2: o mod parava logo ao carregar e a janela dizia que o jogo estava pausado. Corrigido
