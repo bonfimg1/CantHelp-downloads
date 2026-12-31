@@ -1,9 +1,8 @@
-assinatura=EaLDr/62bKDCn82bgSnQiXdjbNKSTGrHTEARBJvA/4ge8+r3yzl4Zb77QyUK2LLLt2GzGsW0UoH2Qb9Z6PyFhCzh1ys1pQ7G4YxKpKjDnm9UgZDnmUwNMbo2CcDeUU/vt21mzLuwNTVo6fdUDkd8ZYwrqEKBrbPUMcHztjXF3U/hiXiRWLDxLh3L+FrAHilMuyelAl7upBrVTHIr1a6RcCFvVqiWSJIv9f61xHJI38j+ZXXbmT3ScDCmCdYgiRp4mDYdEr8cu8BqOuFZYknrBow34nZs9QXVQC0e/0ieylRUSYHZu1y6gLuESincMTVncQ4TvP5z5hsMuSB8V9eo/Psrkc1O+UL2pn9RhVtV+L7gUnQq8jfF5HyBdkPZ4Zza1uAcIz6Gm+hbvB6Gs7fJbEdqCQTw99OdHW/5ydBrLKuLxxSILDbMzFWcRU0m+p0sT+LG0s88uq7QE7EO7o4Al/3YJ9w973poDGuGrVcUHX6TR5Ks9bN5sfg5Ae+ATH65
-versao=3.8.0
+assinatura=uibCjECPPmex31RXV00dVp/B6KB5biqMSg7wLoIXHA4D70zLcICl/qq6W+C8uEf8cCT6VjGZkOdZXNt3rR2jpSWViIbxxpfuKX2mTXpdXq8OCmg6ItSEiPI0E/zf2nvl08aZ1r7GzhUwQmSsxH9E4gkLPNOZdcyNBf+v9L7nusboWSeWWZhCO3/0iRSMgK2xSJ1JOzoVunBjGknGwgLw88xcUzHlorKl6yJvJav/2S/KIzD66wMdxR4KTapI6VbO+jXiYAPGk4p8kx+TcbemZv4wwgXR8+O/QoTvURlP/ZV2XVGwNHar1sL82NZtW3EOQBbFAR/UUy42RvTn71jeV6M2IRn8b80Aj5MUVlG2I0j6/f6qUUUvi+cIJVQwXAlxTLvMIdsAQrImNPN7sHgyXDqmVPiCPqGMu6bHujmCNvcTlaezvLrOQBRwTY++PTc/3TGM27QitcyvaVZ9CLc40u0B9a6+H7VqwdOSskJEixfjwfnr1SeDe6vShDf8EuLW
+versao=3.9.0
 arquivo=CantHelp-Instalador.exe
-sha256=24c2052590da6486985b31befe1fc7a3f011c4b62b68a8a1cc379b33a5e5440a
-tamanho=407040
-nota=Todos os jogos agora têm a mesma base: favoritas, atalho por opção, aviso na tela, busca, desligar tudo, saves e diário
-nota=Red Dead Redemption 2: fixar conquista na tela e Ajuda na hora certa
-nota=Os atalhos valem só para o jogo aberto
-nota=Atualizar sozinho agora também espera o Red Dead e o Tarkov fecharem
+sha256=126d748094db6585436578c0e6a914296cb5ba1f136b23aaac427dca4b77bc64
+tamanho=422400
+nota=Red Dead Redemption 2: escolha sua honra, da mínima à máxima
+nota=Desbloqueie armas e roupas que as lojas ainda não vendem. O CantHelp copia seu save antes
+nota=Botão Tirar procurado, e a opção sem recompensa agora vale para todos os estados
